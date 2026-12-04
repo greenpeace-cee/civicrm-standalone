@@ -1,5 +1,7 @@
 # CiviCRM Standalone (Project Template)
 
+[![Build](https://github.com/greenpeace-cee/civicrm-standalone/actions/workflows/build.yml/badge.svg?branch=gpat)](https://github.com/greenpeace-cee/civicrm-standalone/actions/workflows/build.yml?query=branch%3Agpat)
+
 This is a project-template for [CiviCRM Standalone](https://lab.civicrm.org/dev/core/-/wikis/standalone). You may use this to initialize a new web-site running [CiviCRM](https://civicrm.org) -- *without* requiring any other content management system (such as Drupal or WordPress).
 
 This template is based on [composer](https://getcomposer.org/). It is geared toward site-builders. You may use `composer` for site-building operations -- such as upgrading the application and managing third-party add-ons.
